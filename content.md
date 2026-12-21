@@ -3,7 +3,7 @@ In the code cell below use the `scipy.integrate.quad()` function to calculate th
 $$
 \int_0^1 x^2 \, dx &\approx 0.333 \\
 \int_{\pi}^{2\pi} \sin(x) \, dx &\approx -2 \\
-\int_1^3 (x^2 + x - 3) \, dx &\approx 1.718 \\
+\int_1^3 (x^2 + x - 3) \, dx &\approx 6.667 \\
 $$
 
 ```py-cell
