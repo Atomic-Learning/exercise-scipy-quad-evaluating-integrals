@@ -13,7 +13,7 @@ Click below for hints:
 > * You can define your own function if an appropriate one doesn't already exist in the `math`{.python} module.
 > * Remember that `scipy.integrate.quad()`{.python} returns a tuple, where the first element is the integral value and the second element is an estimate of the absolute error.
 
-````py-cell
+```py-cell
 # Write your code here
 
 ```
