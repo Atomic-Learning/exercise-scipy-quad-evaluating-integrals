@@ -14,7 +14,9 @@
     "duration": 7,
     "prerequisites": [
         "scipy-integrate-quad",
-        "python-math-module"
+        "python-math-module",
+        "python-defining-functions",
+        "maths-trigonometry-sine-cosine"
     ],
     "related": [
     ],
