@@ -1,22 +1,24 @@
 {
-    "title": "",
-    "slug": "",
-    "description": "",
+    "title": "Exercise: Evaluating Integrals using scipy.integrate.quad()",
+    "slug": "exercise-scipy-quad-evaluating-integrals",
+    "description": "Use scipy.integrate.quad() to calculate the integrals of a collection of simple functions.",
     "authors": [
-        "",
-        ""
+        "chris-cooling"
     ],
     "tags": [
-        "",
-        ""
+        "python",
+        "scipy",
+        "calculus",
+        "exercise"
     ],
-    "duration": 0,
+    "duration": 7,
     "prerequisites": [
-        "",
-        ""
+        "scipy-integrate-quad",
+        "python-math-module"
     ],
     "related": [
-        "",
-        ""
+    ],
+    "python_package": [
+        "scipy"
     ]
 }
