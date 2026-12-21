@@ -1,9 +1,9 @@
 In the code cell below use the `scipy.integrate.quad()` function to calculate the definite integrals given below. In each case, an approximate numerical value is given so you can check you're producing the right answer.
 
 $$
-\int_0^1 x^2 \, dx \approx 0.333 \\
-\int_{\pi}^{2\pi} \sin(x) \, dx \approx -2 \\
-\int_1^3 (x^2 + x - 3) \, dx \approx 1.718 \\
+\int_0^1 x^2 \, dx &\approx 0.333 \\
+\int_{\pi}^{2\pi} \sin(x) \, dx &\approx -2 \\
+\int_1^3 (x^2 + x - 3) \, dx &\approx 1.718 \\
 $$
 
 ```py-cell
